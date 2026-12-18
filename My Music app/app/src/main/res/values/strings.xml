@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Sri music</string>
+    <string name="custom">Custom</string>
+    <string name="selected">Selected · %1$d</string>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <color name="ink">#100E20</color>
+    <style name="SriMusic" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/ink</item>
+        <item name="android:colorAccent">#B99CFF</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <color name="bg_aurora">#062327</color>
+    <color name="bg_ember">#2E1026</color>
+    <color name="bg_lotus">#191338</color>
+</resources>
